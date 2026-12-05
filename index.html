@@ -7,22 +7,19 @@
     <meta name="description" content="Kabiraj Khatiwada - walking towards science and nature" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <!-- <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" /> -->
-    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Newsreader:wght@600&display=swap" rel="stylesheet" />
     <style>
       :root {
-        --panel: #f8f8f5;
-        --panel-soft: #eef1ed;
-        --panel-border: rgba(32, 37, 34, 0.14);
+        --panel: #fafaf7;
+        --panel-soft: #f1f3ef;
+        --panel-border: rgba(32, 37, 34, 0.12);
         --text: #202522;
-        --text-soft: #5f6b64;
-        --text-faint: #7d887f;
+        --text-soft: #667169;
+        --text-faint: #5f6b64;
         --accent: #356859;
         --accent-soft: rgba(53, 104, 89, 0.1);
-        --max: 920px;
-        /* --display-font: "Newsreader", Georgia, serif;
-        --body-font: "Space Grotesk", -apple-system, BlinkMacSystemFont, sans-serif; */
-        --display-font: "Geist", -apple-system, BlinkMacSystemFont, sans-serif;
+        --max: 1040px;
+        --display-font: "Newsreader", Georgia, serif;
         --body-font: "Geist", -apple-system, BlinkMacSystemFont, sans-serif;
       }
 
@@ -48,8 +45,8 @@
       body {
         margin: 0;
         font-family: var(--body-font);
-        font-size: 15px;
-        line-height: 1.45;
+        font-size: 16px;
+        line-height: 1.65;
         color: var(--text);
         background: var(--panel);
         min-height: 100vh;
@@ -82,7 +79,7 @@
       .topbar-inner {
         width: min(var(--max), calc(100% - 2rem));
         margin: 0 auto;
-        min-height: 80px;
+        min-height: 72px;
         display: flex;
         align-items: center;
         justify-content: space-between;
@@ -115,22 +112,6 @@
         gap: 10px;
       }
 
-      .quick-nav a {
-        text-decoration: none;
-        color: var(--text-soft);
-        font-size: 14px;
-        border-bottom: 1px solid transparent;
-        padding: 4px 0;
-        transition: 0.2s ease;
-      }
-
-      .quick-nav a:hover,
-      .quick-nav a.active {
-        color: var(--text);
-        border-color: var(--accent);
-        background: transparent;
-      }
-
       .theme-toggle {
         border: 0;
         color: var(--text-soft);
@@ -149,21 +130,21 @@
 
       main {
         width: min(var(--max), calc(100% - 2rem));
-        margin: 88px auto 104px;
+        margin: 60px auto 80px;
       }
 
       section {
-        margin-bottom: 96px;
+        margin-bottom: 40px;
         padding: 0;
       }
 
       .hero {
         display: grid;
-        grid-template-columns: minmax(0, 1.35fr) minmax(240px, 0.65fr);
-        align-items: end;
-        gap: clamp(40px, 8vw, 96px);
+        grid-template-columns: minmax(0, 1.55fr) minmax(260px, 0.45fr);
+        align-items: start;
+        gap: clamp(40px, 7vw, 80px);
         max-width: none;
-        padding-bottom: 48px;
+        padding-bottom: 40px;
         border-bottom: 1px solid var(--panel-border);
       }
 
@@ -171,95 +152,46 @@
         max-width: 650px;
       }
 
-      .hero-kicker {
-        font-family: var(--body-font);
-        margin: 0;
-        letter-spacing: 0.16em;
-        text-transform: uppercase;
-        font-size: 12px;
-        font-weight: 600;
-        color: var(--accent);
-      }
-
-      h1 {
-        margin: 12px 0 20px;
+      .hero h2 {
+        margin: 0 0 16px;
         font-family: var(--display-font);
-        font-size: clamp(2.5rem, 7vw, 4.5rem);
-        font-weight: 500;
-        line-height: 0.98;
-        letter-spacing: -0.045em;
+        font-size: clamp(2rem, 4vw, 2.5rem);
+        font-weight: 600;
+        line-height: 1.1;
+        letter-spacing: -0.04em;
       }
 
       .hero-copy {
         color: var(--text);
-        max-width: 62ch;
+        max-width: 42rem;
         margin: 0;
-        font-size: clamp(17px, 2vw, 20px);
-        line-height: 1.7;
-        letter-spacing: -0.01em;
+        font-size: clamp(17px, 1.7vw, 19px);
+        line-height: 1.35;
+        letter-spacing: -0.008em;
       }
 
-      .hero-copy br {
-        display: block;
-        content: "";
-        margin-top: 0.8em;
+      .hero-copy p {
+        margin: 0 0 12px;
       }
 
-      .hero-links {
-        margin-top: 18px;
-        display: flex;
-        flex-wrap: wrap;
-        gap: 12px;
-      }
-
-      .btn {
-        border: 1px solid rgba(14, 165, 233, 0.35);
-        color: var(--text);
-        text-decoration: none;
-        padding: 10px 14px;
-        border-radius: 12px;
-        font-weight: 500;
-        background: rgba(14, 165, 233, 0.12);
-      }
-
-      .btn.ghost {
-        background: transparent;
-      }
-
-      .hero-card {
-        border: 1px solid rgba(99, 197, 255, 0.32);
-        background: rgba(11, 19, 31, 0.9);
-        border-radius: 16px;
-        padding: 18px;
-        display: flex;
-        flex-direction: column;
-        gap: 12px;
-      }
-
-      .hero-card h2 {
-        margin: 0;
-        font-size: 20px;
-      }
-
-      .hero-card p {
-        margin: 0;
-        color: var(--text-soft);
+      .hero-copy p:last-child {
+        margin-bottom: 0;
       }
 
       .facts {
         margin-top: 0;
         display: grid;
         grid-template-columns: 1fr;
-        gap: 20px;
-        padding: 22px;
+        gap: 0;
+        padding: 8px 20px;
         border: 1px solid var(--panel-border);
-        border-radius: 14px;
+        border-radius: 16px;
         background: var(--panel-soft);
       }
 
       .fact {
         border-right: 0;
-        padding: 0 0 20px;
+        padding: 16px 0;
         border-bottom: 1px solid var(--panel-border);
         background: transparent;
       }
@@ -281,44 +213,53 @@
 
       .fact .value {
         display: block;
-        margin-top: 4px;
-        font-size: clamp(13px, 1vw, 15px);
-        line-height: 1.45;
-      }
-
-      .fact-highlight {
-        background: transparent;
-      }
-
-      .fact .hint {
-        display: block;
         margin-top: 5px;
+        font-size: 14px;
+        line-height: 1.55;
+      }
+
+      .status-card {
+        display: flex;
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 4px;
+        margin: 24px 0 18px;
+        padding: 12px 0;
+        border-top: 1px solid var(--panel-border);
+        border-bottom: 1px solid var(--panel-border);
+      }
+
+      .status-message {
+        font-size: 14px;
+        line-height: 1.55;
+      }
+
+      .status-time {
+        margin: 0;
+        color: var(--text-soft);
         font-size: 12px;
-        color: var(--text-soft);
+        line-height: 1.55;
+        text-align: left;
       }
 
-      .section-title {
-        margin: 0 0 14px;
-        font-size: clamp(1.4rem, 4vw, 2rem);
-      }
-
-      .section-lead {
-        margin: -8px 0 16px;
+      .last-updated {
+        margin: 0;
         color: var(--text-soft);
+        font-size: 12px;
+        font-style: italic;
       }
 
       .link-grid {
         display: grid;
         grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 12px;
+        gap: 14px;
         max-width: none;
         margin: 0 auto;
       }
       
-        .section-intro {
-          max-width: 760px;
-          margin: 0 auto 12px;
-        }
+      .section-intro {
+        margin: 0 0 12px;
+      }
 
       .link-item {
         display: flex;
@@ -327,16 +268,12 @@
         text-decoration: none;
         color: var(--text);
         border: 1px solid var(--panel-border);
-        border-radius: 12px;
-        padding: 18px;
+        border-radius: 14px;
+        padding: 20px;
         background: var(--panel-soft);
         position: relative;
         overflow: hidden;
         transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease, background-color 0.18s ease;
-      }
-
-      .link-item::before {
-        display: none;
       }
 
       .link-item:hover,
@@ -360,10 +297,6 @@
         flex: 1;
       }
 
-      .link-logo {
-        display: none;
-      }
-
       .link-main {
         position: relative;
         z-index: 1;
@@ -383,9 +316,9 @@
       .link-item .link-desc {
         display: block;
         color: var(--text-soft);
-        font-size: clamp(12px, 1.02vw, 14px);
-        margin-top: 2px;
-        line-height: 1.35;
+        font-size: 14px;
+        margin-top: 4px;
+        line-height: 1.45;
         white-space: normal;
         overflow-wrap: anywhere;
         text-wrap: pretty;
@@ -420,11 +353,6 @@
         transform: translateY(0) scale(0.98);
       }
 
-      .free-time {
-        background: var(--panel);
-        border-color: rgba(30, 41, 59, 0.1);
-      }
-
       .subsection-title {
         display: inline-flex;
         align-items: center;
@@ -446,98 +374,6 @@
         border: 0;
         border-radius: 0;
         padding: 0;
-      }
-
-      .free-grid {
-        display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 18px;
-        max-width: 760px;
-        margin: 0 auto;
-      }
-
-      .free-item {
-        display: block;
-        text-decoration: none;
-        color: #1f2937;
-        border-radius: 12px;
-        padding: 10px 12px;
-        min-height: 46px;
-        position: relative;
-        overflow: hidden;
-        border: 1px solid rgba(126, 146, 170, 0.24);
-        background: rgba(12, 20, 31, 0.92);
-        transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease, background-color 0.18s ease;
-      }
-
-      .free-item.spotify {
-        background: rgba(255, 255, 255, 0.9);
-      }
-
-      .free-item.photo {
-        background: rgba(255, 255, 255, 0.9);
-      }
-
-      .free-item:hover,
-      .free-item:focus-visible {
-        transform: translateY(-3px);
-        border-color: rgba(14, 165, 233, 0.4);
-        background: #ffffff;
-        box-shadow: 0 18px 28px -18px rgba(15, 23, 42, 0.54);
-      }
-
-      .free-item:focus-visible {
-        outline: 5px solid rgba(14, 165, 233, 0.48);
-        outline-offset: 2px;
-      }
-
-      .free-top {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        gap: 8px;
-        position: relative;
-        z-index: 1;
-      }
-
-      .free-left {
-        display: inline-flex;
-        align-items: center;
-        gap: 8px;
-        min-width: 0;
-      }
-
-      .free-icon {
-        width: 26px;
-        height: 26px;
-        border-radius: 8px;
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        font-size: 13px;
-        background: rgba(241, 245, 249, 0.9);
-        color: #475569;
-      }
-
-      .free-label {
-        font-weight: 700;
-        font-size: clamp(13px, 1.05vw, 14px);
-        line-height: 1.2;
-      }
-
-      .free-arrow {
-        flex-shrink: 0;
-        transition: transform 0.16s ease, color 0.16s ease;
-      }
-
-      .free-item:hover .free-arrow,
-      .free-item:focus-visible .free-arrow {
-        transform: translateX(2px);
-        color: #0284c7;
-      }
-
-      .free-desc {
-        display: none;
       }
 
       .social-row {
@@ -596,16 +432,8 @@
       }
 
       .pressable.is-clicked,
-      .free-item.is-clicked,
       .social-row a.is-clicked {
         transform: translateY(0) scale(0.98);
-      }
-
-      .status {
-        margin-top: 14px;
-        font-family: var(--body-font);
-        color: var(--text-soft);
-        font-size: 13px;
       }
 
       @media (max-width: 900px) {
@@ -616,6 +444,10 @@
 
         .hero {
           gap: 40px;
+        }
+
+        .facts {
+          order: 0;
         }
 
         .topbar-inner {
@@ -635,12 +467,38 @@
 
       @media (max-width: 640px) {
         main {
-          margin-top: 56px;
+          margin-top: 44px;
           margin-bottom: 72px;
         }
 
+        .topbar-inner {
+          align-items: center;
+          flex-direction: row;
+          padding: 8px 0;
+        }
+
+        .brand {
+          font-size: 1.2rem;
+        }
+
+        .brand small {
+          font-size: 12px;
+        }
+
+        .theme-toggle {
+          margin-top: 0;
+        }
+
+        .hero {
+          gap: 28px;
+        }
+
+        .hero {
+          padding-bottom: 32px;
+        }
+
         section {
-          margin-bottom: 72px;
+          margin-bottom: 36px;
         }
 
         .topbar-inner {
@@ -651,29 +509,18 @@
           padding: 16px;
         }
 
-        .link-logo {
-          width: 22px;
-          height: 22px;
-        }
-
         .link-arrow {
           width: 22px;
           height: 22px;
           font-size: 11px;
         }
 
-        .fact .hint {
-          font-size: 11px;
-        }
       }
 
 
 
       .connect-container {
         display: block;
-        /* grid-template-columns: 90px minmax(0, 1fr);
-        align-items: center; */
-        /* gap: 50px; */
         padding: 20px 0 0;
         border-top: 1px solid var(--panel-border);
       }
@@ -707,33 +554,17 @@
         justify-content: flex-start;
       }
 
-      .connect-avatar {
-        width: 120px;
-        height: 120px;
-        padding: 1px;
-        border: 0px solid var(--panel-border);
-        border-radius: 80%;
-        background: var(--panel);
-      }
-
-      .connect-avatar img {
-        width: 100%;
-        height: 100%;
-        border-radius: 10%;
-        object-fit: cover;
-        display: block;
-      }
-
       .about-row {
         display: flex;
-        align-items: center;
-        gap: 14px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
         margin-top: 8px;
       }
       
       .about-photo {
-        width: 64px;
-        height: 64px;
+        width: 82px;
+        height: 82px;
         border-radius: 50%;
         object-fit: cover;
         border: 1px solid var(--panel-border);
@@ -744,29 +575,28 @@
         margin-top: 0;
       }
 
-      @media (max-width: 768px) {
-        .connect-container {
-          grid-template-columns: 74px minmax(0, 1fr);
-          gap: 16px;
-        }
-
-        .connect-links {
-          width: 100%;
-        }
-
-        .connect-avatar {
-          width: 80px;
-          height: 80px;
-        }
-      }
     </style>
   </head>
 
-  <body class="theme-dark">
+  <body>
+    <script>
+      (function () {
+        var theme;
+        try {
+          theme = localStorage.getItem("site-theme");
+        } catch (e) {}
+
+        if (theme !== "light" && theme !== "dark") {
+          theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        }
+
+        document.body.className = "theme-" + theme;
+      })();
+    </script>
     <header class="topbar">
       <div class="topbar-inner">
         <a class="brand" href="#home">
-          Kabi Raj Khatiwada
+          Kabiraj Khatiwada
           <small>walking towards science and nature</small>
         </a>
 
@@ -780,56 +610,53 @@
     <main>
       <section class="hero" id="home">
         <div>
-          <p class="hero-kicker"><fontsize style="font-size: 1.2rem;">Namaste</fontsize></p>
-          <p class="hero-copy">
-           Thanks for stopping by!<br>
-           I am a PhD candidate focused on understanding biogeochemical processes that govern carbon fluxes in forested wetlands. <br>
-           My research integrates micrometeorological data, especially eddy covariance measurements, with process based modeling approaches,
-           to gain insights into methane and carbon flux dynamics in wetland ecosystems. <br>
-           I also have experience working on hydro-meteorological processes and river dynamics in Himalayan river basins. <br>
-          </p>
+          <h2>Namaste</h2>
+          <div class="hero-copy">
+            <p>Thanks for stopping by! <br>
+            On this webpage, I share my CV and research interests.</p>
+
+            <p>My work focuses on understanding the temporal and spatial variability of carbon dioxide and methane fluxes in forested wetlands. 
+              By combining eddy covariance measurements with process-based modeling, 
+              I aim to quantify the biogeochemical and hydrological controls on these fluxes.</p>
+
+            <p>During and after my MS in Nepal, I worked on hydrometeorology and river dynamics in Himalayan river basins.</p>
+          </div>
         </div>
-             <!-- <div class="facts">
+        <aside class="facts" aria-label="About Kabiraj">
             <div class="fact">
-              <span class="label">About</span>
-              <span class="value">you can call me Kabi.</span>
-            </div> -->
-            <div class="fact">
-              <span class="label">About</span>
+              <span class="label">Hello</span>
               <div class="about-row">
                 <img class="about-photo" src="https://kabiraj404.github.io/images/dp.jpg" alt="Kabiraj Khatiwada" />
-                <span class="value">you can call me Kabi.</span>
+                <span class="value"> I am Kabiraj, but call me Kabi.</span>
               </div>
             </div>
             <div class="fact">
               <span class="label">Currently</span>
-              <span class="value">PhD Student, University of Arkansas, Fayetteville, AR</span>
+              <span class="value">PhD candidate, University of Arkansas, Fayetteville, AR</span>
             </div>
             <div class="fact">
-              <span class="label">Experience Areas</span>
+              <span class="label">Research Interests</span>
               <span class="value">forested wetlands, methane flux, wetland carbon biogeochemistry, hydro-meteorological processes</span>
             </div>
-          </div>
+        </aside>
       </section>
 
       <section id="links">
           <div class="section-intro">
-            <h2 class="subsection-title">Find me at</h2>
+            <h2 class="subsection-title">Find my work at</h2>
           </div>
         <div class="link-grid">
           <a class="link-item" href="https://kabiraj404.github.io/CV/" target="_blank" rel="noopener noreferrer" aria-label="Open CV page">
             <span class="link-left">
-              <img class="link-logo" src="https://api.dicebear.com/9.x/thumbs/svg?seed=cv-link" alt="CV avatar" />
               <span class="link-main">
                 <span class="link-title">CV</span>
-                <span class="link-desc">Latest curriculum vitae.</span>
+                <span class="link-desc">My academic background and experience.</span>
               </span>
             </span>
             <span class="link-arrow" aria-hidden="true">→</span>
           </a>
           <a class="link-item" href="https://scholar.google.com/citations?user=ve5N1xsAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" aria-label="Open google scholar page">
             <span class="link-left">
-              <img class="link-logo" src="https://api.dicebear.com/9.x/thumbs/svg?seed=portfolio-link" alt="Portfolio avatar" />
               <span class="link-main">
                 <span class="link-title">Google Scholar</span>
                 <span class="link-desc">Publications and citations.</span>
@@ -839,20 +666,18 @@
           </a>
            <a class="link-item" href="https://kabiraj404.github.io/CV/visual.html" target="_blank" rel="noopener noreferrer" aria-label="Open visual CV page">
             <span class="link-left">
-              <img class="link-logo" src="https://api.dicebear.com/9.x/thumbs/svg?seed=scholar-link" alt="Scholar avatar" />
               <span class="link-main">
                 <span class="link-title">Annual Storyboard</span>
-                <span class="link-desc">Contemporary visual diary of my journey.</span>
+                <span class="link-desc">A visual look at my year in review.</span>
               </span>
             </span>
             <span class="link-arrow" aria-hidden="true">→</span>
           </a>
           <a class="link-item" href="https://runkle.uark.edu/team/kabi/" target="_blank" rel="noopener noreferrer" aria-label="Open landscape flux group page">
             <span class="link-left">
-              <img class="link-logo" src="https://api.dicebear.com/9.x/thumbs/svg?seed=scholar-link" alt="Scholar avatar" />
               <span class="link-main">
                 <span class="link-title">The Landscape Flux Group</span>
-                <span class="link-desc">I am working in this research group led by Professor Benjamin Runkle.</span>
+                <span class="link-desc">My research group, lead by Dr. Runkle.</span>
               </span>
             </span>
             <span class="link-arrow" aria-hidden="true">→</span>
@@ -861,12 +686,8 @@
       </section>
 
       <section id="connect" class="connect-container">
-        <!-- <div class="connect-avatar">
-          <img src="https://kabiraj404.github.io/images/dp.jpg" alt="Kabiraj Khatiwada" />
-        </div> -->
-
         <div class="connect-links">
-          <span class="subsection-title plain">Let's connect at</span>
+          <span class="subsection-title plain">Let's get in touch at</span>
           <div class="social-row">
             <a href="https://www.linkedin.com/in/kabiraj404" aria-label="Open LinkedIn profile">
               <span class="social-icon" aria-hidden="true">in</span>
@@ -876,27 +697,24 @@
         </div>
       </section>
 
-        <div class="fact fact-highlight">
-            <span class="value"><strong id="weekend-days">--</strong> days until the weekend </span>
-            <span class="hint">Enjoy now <span id="live-time">Loading time...</span>, (CT).</span>
-        </div>
-      <!-- </section> -->
-        <p style="font-size: 0.6em; font-style: italic;">Last updated: July 2026</p>
+      <div class="status-card">
+        <span class="status-message" id="weekend-msg"></span>
+        <span class="status-time">Current time at Fayetteville, AR: <span id="live-time">Loading time...</span> (CT)</span>
+      </div>
+      <p class="last-updated">Last updated: June 2026</p>
     </main>
 
     <script>
       (function () {
         var storageKey = "site-theme";
         var homeToggle = document.getElementById("home-theme-toggle");
+        var lastUpdated = document.getElementById("last-updated");
 
         function applyTheme(theme) {
-          var isDark = theme === "dark"; // Correct variable naming and boolean check
-          
-          // Toggle theme-dark class on <body>
+          var isDark = theme === "dark";
           document.body.classList.toggle("theme-dark", isDark);
           document.body.classList.toggle("theme-light", !isDark);
 
-          // Update button text to display what the NEXT action will be
           if (homeToggle) {
             homeToggle.textContent = isDark ? "Light" : "Dark";
             homeToggle.setAttribute(
@@ -906,26 +724,10 @@
           }
         }
 
-        // Load saved preference or fallback to the dark theme.
-        // var savedTheme = "dark";
-        // try {
-        //   savedTheme = localStorage.getItem(storageKey) === "light" ? "light" : "dark";
-        // } catch (e) {
-        //   savedTheme = "dark";
-        // }
-        // applyTheme(savedTheme);
-
-        // Follow the visitor's system theme unless they have chosen one.
-          var savedTheme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
-          try {
-            var stored = localStorage.getItem(storageKey);
-            if (stored === "light" || stored === "dark") savedTheme = stored;
-          } catch (e) {}
-          applyTheme(savedTheme);
+        applyTheme(document.body.classList.contains("theme-dark") ? "dark" : "light");
 
         if (homeToggle) {
           homeToggle.addEventListener("click", function () {
-            // Check if body currently has dark theme and flip it
             var currentIsDark = document.body.classList.contains("theme-dark");
             var nextTheme = currentIsDark ? "light" : "dark";
             
@@ -938,60 +740,55 @@
           });
         }
 
-        var navLinks = Array.prototype.slice.call(document.querySelectorAll(".quick-nav a"));
         var hubLinks = Array.prototype.slice.call(document.querySelectorAll(".link-item"));
-        var freeLinks = Array.prototype.slice.call(document.querySelectorAll(".free-item"));
         var socialLinks = Array.prototype.slice.call(document.querySelectorAll(".social-row a"));
-        var sections = Array.prototype.slice.call(document.querySelectorAll("main section[id]"));
-        var weekendDays = document.getElementById("weekend-days");
+        var weekendMsg = document.getElementById("weekend-msg");
         var liveTime = document.getElementById("live-time");
+        var centralWeekdayNumbers = {
+          Sun: 0,
+          Mon: 1,
+          Tue: 2,
+          Wed: 3,
+          Thu: 4,
+          Fri: 5,
+          Sat: 6
+        };
+        var centralWeekdayFormatter = new Intl.DateTimeFormat("en-US", {
+          timeZone: "America/Chicago",
+          weekday: "short"
+        });
 
         function updateTime() {
-          var now = new Date();
-          liveTime.textContent = now.toLocaleTimeString([], {
+          liveTime.textContent = new Date().toLocaleTimeString("en-US", {
+            timeZone: "America/Chicago",
             hour: "2-digit",
             minute: "2-digit",
-            second: "2-digit"
+            second: "2-digit",
+            hour12: true
           });
         }
 
         function updateWeekendCountdown() {
-          var today = new Date();
-          var dayOfWeek = today.getDay();
-          var saturday = 6;
-          var daysLeft = (saturday - dayOfWeek + 7) % 7;
-          weekendDays.textContent = String(daysLeft);
+          var dayOfWeek = centralWeekdayNumbers[centralWeekdayFormatter.format(new Date())];
+          if (dayOfWeek === 0 || dayOfWeek === 6) {
+            weekendMsg.textContent = "Glad it's finally the weekend.";
+            return;
+          }
+
+          var daysLeft = 6 - dayOfWeek;
+          weekendMsg.textContent = daysLeft + (daysLeft === 1 ? " day" : " days") + " until the weekend";
         }
 
-        function updateActiveNav() {
-          var position = window.scrollY + 120;
-          var activeId = "home";
-
-          sections.forEach(function (section) {
-            if (position >= section.offsetTop) {
-              activeId = section.id;
-            }
-          });
-
-          navLinks.forEach(function (link) {
-            var href = link.getAttribute("href") || "";
-            link.classList.toggle("active", href === "#" + activeId);
+        function updateLastUpdated() {
+          var modifiedDate = new Date(document.lastModified);
+          lastUpdated.textContent = modifiedDate.toLocaleDateString("en-US", {
+            month: "long",
+            year: "numeric"
           });
         }
-
-        window.addEventListener("scroll", updateActiveNav);
 
         hubLinks.forEach(function (link) {
           link.classList.add("pressable");
-          link.addEventListener("click", function () {
-            link.classList.add("is-clicked");
-            setTimeout(function () {
-              link.classList.remove("is-clicked");
-            }, 180);
-          });
-        });
-
-        freeLinks.forEach(function (link) {
           link.addEventListener("click", function () {
             link.classList.add("is-clicked");
             setTimeout(function () {
@@ -1010,10 +807,10 @@
         });
 
         updateWeekendCountdown();
-        setInterval(updateWeekendCountdown, 3600000);
         updateTime();
-        setInterval(updateTime, 1000);
-        updateActiveNav();
+        updateLastUpdated();
+        setInterval(updateWeekendCountdown, 60000);
+        setInterval(updateTime, 60000);
       })();
     </script>
   </body>
