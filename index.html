@@ -48,8 +48,8 @@
       body {
         margin: 0;
         font-family: var(--body-font);
-        font-size: 16px;
-        line-height: 1.65;
+        font-size: 15px;
+        line-height: 1.45;
         color: var(--text);
         background: var(--panel);
         min-height: 100vh;
@@ -670,10 +670,10 @@
 
 
       .connect-container {
-        display: grid;
-        grid-template-columns: 90px minmax(0, 1fr);
-        align-items: center;
-        gap: 50px;
+        display: block;
+        /* grid-template-columns: 90px minmax(0, 1fr);
+        align-items: center; */
+        /* gap: 50px; */
         padding: 20px 0 0;
         border-top: 1px solid var(--panel-border);
       }
@@ -724,6 +724,26 @@
         display: block;
       }
 
+      .about-row {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        margin-top: 8px;
+      }
+      
+      .about-photo {
+        width: 64px;
+        height: 64px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 1px solid var(--panel-border);
+        flex-shrink: 0;
+      }
+      
+      .about-row .value {
+        margin-top: 0;
+      }
+
       @media (max-width: 768px) {
         .connect-container {
           grid-template-columns: 74px minmax(0, 1fr);
@@ -769,10 +789,17 @@
            I also have experience working on hydro-meteorological processes and river dynamics in Himalayan river basins. <br>
           </p>
         </div>
-             <div class="facts">
+             <!-- <div class="facts">
             <div class="fact">
               <span class="label">About</span>
               <span class="value">you can call me Kabi.</span>
+            </div> -->
+            <div class="fact">
+              <span class="label">About</span>
+              <div class="about-row">
+                <img class="about-photo" src="https://kabiraj404.github.io/images/dp.jpg" alt="Kabiraj Khatiwada" />
+                <span class="value">you can call me Kabi.</span>
+              </div>
             </div>
             <div class="fact">
               <span class="label">Currently</span>
@@ -834,9 +861,9 @@
       </section>
 
       <section id="connect" class="connect-container">
-        <div class="connect-avatar">
+        <!-- <div class="connect-avatar">
           <img src="https://kabiraj404.github.io/images/dp.jpg" alt="Kabiraj Khatiwada" />
-        </div>
+        </div> -->
 
         <div class="connect-links">
           <span class="subsection-title plain">Let's connect at</span>
@@ -880,13 +907,21 @@
         }
 
         // Load saved preference or fallback to the dark theme.
-        var savedTheme = "dark";
-        try {
-          savedTheme = localStorage.getItem(storageKey) === "light" ? "light" : "dark";
-        } catch (e) {
-          savedTheme = "dark";
-        }
-        applyTheme(savedTheme);
+        // var savedTheme = "dark";
+        // try {
+        //   savedTheme = localStorage.getItem(storageKey) === "light" ? "light" : "dark";
+        // } catch (e) {
+        //   savedTheme = "dark";
+        // }
+        // applyTheme(savedTheme);
+
+        // Follow the visitor's system theme unless they have chosen one.
+          var savedTheme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+          try {
+            var stored = localStorage.getItem(storageKey);
+            if (stored === "light" || stored === "dark") savedTheme = stored;
+          } catch (e) {}
+          applyTheme(savedTheme);
 
         if (homeToggle) {
           homeToggle.addEventListener("click", function () {
